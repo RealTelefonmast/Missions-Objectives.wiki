@@ -9,6 +9,6 @@ This tool allows you to:
 * Create mission or objective specific incidents that unlock when certain ones are complete.
 * And much more which will be explained thoroughly.
 
-Continue: [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/Get-Started)
+Continue: [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/1.-Get-Started)
 
 ![The Mission Window](https://i.imgur.com/jZA1uDb.png)
