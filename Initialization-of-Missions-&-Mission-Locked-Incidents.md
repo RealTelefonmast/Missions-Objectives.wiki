@@ -1,5 +1,5 @@
 This framework also introduces a custom IncidentDef.
-This def can start a mission as an incident, or have an incident that only fires once certain missions or objectives are done.
+This incident can start a mission, you can also lock the incident from firing with mission/objective specific conditions.
 
 If a mission is not included in a MissionIncidentDef, it will be automatically initialized, if its conditions apply.
 
