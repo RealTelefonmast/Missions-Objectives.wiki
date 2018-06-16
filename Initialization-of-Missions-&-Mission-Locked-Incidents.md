@@ -1,6 +1,8 @@
 This framework also introduces a custom IncidentDef.
 This def can start a mission as an incident, or have an incident that only fires once certain missions or objectives are done.
 
+If a mission is not included in a MissionIncidentDef, it will be automatically initialized, if its conditions apply.
+
 ```xml
 <!-- This only shows the new custom attributes, you might still need to add vanilla ones -->
 <Def ParentName="MissionIncident">
