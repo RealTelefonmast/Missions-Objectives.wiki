@@ -1,5 +1,6 @@
 The following Mission deals with the death of a Hare, reader discretion is advised.
 
+More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Objectives/wiki/3.-Create-Objectives)
 ```xml
 	<Def ParentName="MissionBase">
 		<defName>Mission_DeathOfAHare</defName>
