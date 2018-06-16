@@ -10,3 +10,5 @@ This tool allows you to:
 * And much more which will explained thoroughly.
 
 Continue: [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/Get-Started)
+
+![The Mission Window](https://i.imgur.com/jZA1uDb.png)
