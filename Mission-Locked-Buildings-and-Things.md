@@ -1,7 +1,7 @@
 You can easily lock structures behind Objectives.
 
-Simply use the `ParentName="Mission_BuildingBase"` for Buildings.
-Unfortunately craftable items cannot be locked.
+Simply use the `ParentName="Mission_BuildingBase"` for Buildings and `ParentName="Mission_ThingDef" for any other Things!
+You might need to create custom Bases though, eg. for apparel.
 
 Example:
 ```xml
