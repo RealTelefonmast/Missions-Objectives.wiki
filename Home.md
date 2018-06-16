@@ -1,7 +1,7 @@
 ## Missions&Objectives - A core for creating custom storylines.
 
 This modding tool allows you to create custom missions and objectives purely in xml.
- No C# needed!
+No C# needed!
 
 This tool allows you to:
 * Create custom Missions with various objectives.
