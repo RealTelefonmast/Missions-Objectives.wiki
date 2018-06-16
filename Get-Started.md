@@ -18,3 +18,5 @@ It should look something like this:
 	<boxFailed>UI/Icons/Failed</boxFailed>
 </Def>
 ```
+
+Continue: [Create Missions](https://github.com/RealTelefonmast/Missions-Objectives/wiki/Missions)
