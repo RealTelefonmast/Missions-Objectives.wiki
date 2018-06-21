@@ -59,11 +59,12 @@ More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Ob
 		<targetPawns>
 			<li>Hare</li>
 		</targetPawns>
+		<killAmount>1</killAmount>
 		<timerDays>1</timerDays>
 		<incidentsOnFail>
 			<li Class="MissionsAndObjectives.IncidentProperties">
 				<type>CustomWorker</type>
-				<category>Threat_Big</category>
+				<category>ThreatBig</category>
 				<tale>Raid</tale>
 				<workerClass>HareHuntMod.HareMadhuntInvasion</workerClass>
 			</li>
