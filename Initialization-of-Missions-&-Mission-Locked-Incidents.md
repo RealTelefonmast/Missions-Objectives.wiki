@@ -30,6 +30,9 @@ If a mission is not included in a MissionIncidentDef, it will be automatically i
 		<li>ObjectiveDef</li>
 	</objectiveRequisites>
 	<!-- This part is only necessary when you use `MissionStart`, it defines the missions that get activated -->
+	<customIncident>
+		<!-- Check 'IncidentProperties' to see what you can put here -->
+	</customIncident>
 	<missionUnlocks>	
 		<li>MissionDef1</li>
 		<li>...</li>
