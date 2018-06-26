@@ -2,17 +2,18 @@ The following Mission deals with the death of a Hare, reader discretion is advis
 
 More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Objectives/wiki/3.-Create-Objectives)
 ```xml
-	<Def ParentName="MissionBase">
+	<MissionsAndObjectives.MissionDef>
 		<defName>Mission_DeathOfAHare</defName>
 		<label>Dinner Time</label>
 		<description>Our colony is starving, we could really use a nice meal!</description>
+		<hideOnComplete>true</hideOnComplete>
 		<objectives>
 			<li>ReadyTheArms</li>
 			<li>FindAHare</li>
 			<li>HuntAHare</li>
 			<li>MakeAYummyMeal</li>
 		</objectives>
-	</Def>
+	</MissionsAndObjectives.MissionDef>
 ```
 
 ```xml
@@ -29,52 +30,78 @@ More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Ob
 		</images>
 	</Def>
 
-	<Def ParentName="ObjectiveBase">
+	<MissionsAndObjectives.ObjectiveDef>
+		<defName>ReadyTheArms</defName>
+		<description>We should get a few bows ready, just in case any hares run by.</description>
+		<label>Get some weapons ready.</label>
+		<objectiveType>Craft</objectiveType>
+		<anyTarget>true</anyTarget>
+		<targets>
+			<li>Bow_Short,2</li>
+			<li>Bow_Great</li>
+		</targets>
+		<images>
+			<li>ObjImages/ImageOfABow</li>
+		</images>
+	</MissionsAndObjectives.ObjectiveDef>
+
+	<MissionsAndObjectives.ObjectiveDef>
 		<defName>FindAHare</defName>
-		<description>Now that we have a bow, we should wait for a hare to crawl out.</description>
-		<label>Find a hare.</label>
+		<description>Now that we have a bow, we should wait for a few hares to crawl out.</description>
+		<label>Find a few hares.</label>
 		<objectiveType>Discover</objectiveType>
 		<objectiveRequisites>
 			<li>ReadyTheArms</li>
 		</objectiveRequisites>
-		<targetThings>
-			<li>Hare</li>
-		</targetThings>
-		<dependantOn>
-			<li>FindAHare</li>
-		</dependantOn>
+		<anyTarget>true</anyTarget>
+		<targets>
+			<li>Hare,6</li>
+			<li>Snowhare,6</li>
+		</targets>
 		<images>
 			<li>ObjImages/ImageOfAHareInTheFields</li>
 		</images>
-	</Def>
+	</MissionsAndObjectives.ObjectiveDef>
 
-	<Def ParentName="ObjectiveBase">
+	<MissionsAndObjectives.ObjectiveDef>
 		<defName>HuntAHare</defName>
-		<description>Ah! There it is! Go ahead! KILL IT!!!.</description>
-		<label>Murder the hare.</label>
+		<description>Ah! There they are! Go ahead! KILL THEM!!!.</description>
+		<label>Murder 6 hares.</label>
 		<objectiveType>Hunt</objectiveType>
 		<objectiveRequisites>
 			<li>FindAHare</li>
 		</objectiveRequisites>
-		<targetPawns>
-			<li>Hare</li>
-		</targetPawns>
-		<killAmount>1</killAmount>
+		<anyTarget>true</anyTarget>
+		<targets>
+			<li>Hare,6</li>
+			<li>Snowhare,6</li>
+		</targets>
 		<timerDays>1</timerDays>
 		<incidentsOnFail>
 			<li Class="MissionsAndObjectives.IncidentProperties">
-				<type>CustomWorker</type>
+				<type>Raid</type>
 				<category>ThreatBig</category>
 				<tale>Raid</tale>
-				<workerClass>HareHuntMod.HareMadhuntInvasion</workerClass>
+				<raidFaction>Pirate</raidFaction>				
+				<spawnList>
+					<li>Hare,100</li>
+				</spawnList>
 			</li>
+			<!-- You would need to create this mission! 
+			<li Class="MissionsAndObjectives.IncidentProperties">
+				<type>UnlockMission</type>
+				<missionUnlocks>
+					<li>OHMYGODTHEREISTOOMANYOFTHEM</li>
+				</missionUnlocks>
+			</li>
+			-->
 		</incidentsOnFail>
 		<images>
 			<li>ObjImages/ImageOfAScaredRabbit</li>
 		</images>
-	</Def>
+	</MissionsAndObjectives.ObjectiveDef>
 
-	<Def ParentName="ObjectiveBase">
+	<MissionsAndObjectives.ObjectiveDef>
 		<defName>MakeAYummyMeal</defName>
 		<description>That was a fight, could've ended badly there.</description>
 		<label>Cook a meal.</label>
@@ -82,14 +109,11 @@ More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Ob
 		<objectiveRequisites>
 			<li>HuntAHare</li>
 		</objectiveRequisites>
-		<targetThings>
+		<targets>
 			<li>MealSimple</li>
-		</targetThings>
-		<dependantOn>
-			<li>HuntAHare</li>
-		</dependantOn>
+		</targets>
 		<images>
 			<li>ObjImages/CookedHare</li>
 		</images>
-	</Def>
+	</MissionsAndObjectives.ObjectiveDef>
 ```
