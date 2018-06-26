@@ -7,6 +7,7 @@ More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Ob
 		<label>Dinner Time</label>
 		<description>Our colony is starving, we could really use a nice meal!</description>
 		<hideOnComplete>true</hideOnComplete>
+		<repeatable>false</repeatable>
 		<objectives>
 			<li>ReadyTheArms</li>
 			<li>FindAHare</li>
