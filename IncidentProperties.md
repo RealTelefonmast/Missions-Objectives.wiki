@@ -10,6 +10,8 @@ IncidentTypes:
 * Skyfaller - Use this if you want to spawn objects with a skyfaller, excludes the use of `spawnList`, the positions for each skyfaller are defined by the filter.
 * Raid - Define a custom raid, with `spawnList` you can spawn groups of multiple pawn kinds (explained below), you can also define a custom Faction for the raid.
 
+You might be interested in checking out:
+* [ThingValue](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue)
 ```xml
 <li Class="MissionsAndObjectives.IncidentProperties">
 	<type>IncidentType</type>
@@ -31,7 +33,7 @@ IncidentTypes:
 	<missionUnlocks>
 		<li>MissionDef</li>
 	</missionUnlocks>
-	<!-- Define all things that spawn with this, the first part defined the ThingDef/PawnKindDef you want to spawn, the second part is the amount of that thing/pawn -->
+	<!-- Define all things that spawn with this, check out ThingValue for more info -->
 	<spawnList>
 		<li>ThingDef,123</li>
 	</spawnList>
@@ -53,7 +55,7 @@ IncidentTypes:
 		</spawnAt>
 		<!-- Define a minimum distance from certain things for your things to spawn away from -->
 		<distanceFromThings>
-			<!-- Same as the spawnList, however the value here defines the distance-->
+			<!-- Same as the spawnList, check out ThingValue for more info -->
 			<li>ThingDef,123/li>
 		</distanceFromThings>
 		<!-- These two area filters either Allow/Prefer/Avoid roofed or home cells -->
