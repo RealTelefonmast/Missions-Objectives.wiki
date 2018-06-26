@@ -6,4 +6,5 @@ This is called a "ThingValue", they work as following:
 * Instead of a `ThingDef` you can also use a `PawnKindDef`, this obviously should only be used in pawn related objectives and incidents, i.e. `Hunt` ObjectiveType or `Raid` IncidentType. 
 
 If you have any more questions join the Discord and ask me personally!
+
 https://discord.gg/byncXhu
