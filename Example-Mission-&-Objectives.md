@@ -18,20 +18,7 @@ More info on: [Create Objectives](https://github.com/RealTelefonmast/Missions-Ob
 ```
 
 ```xml
-	<Def ParentName="ObjectiveBase">
-		<defName>ReadyTheArms</defName>
-		<description>We should get a bow ready, just in case a hare runs by.</description>
-		<label>Make a bow.</label>
-		<objectiveType>Craft</objectiveType>
-		<targetThings>
-			<li>Bow_Short</li>
-		</targetThings>
-		<images>
-			<li>ObjImages/ImageOfABow</li>
-		</images>
-	</Def>
-
-	<MissionsAndObjectives.ObjectiveDef>
+		<MissionsAndObjectives.ObjectiveDef>
 		<defName>ReadyTheArms</defName>
 		<description>We should get a few bows ready, just in case any hares run by.</description>
 		<label>Get some weapons ready.</label>
