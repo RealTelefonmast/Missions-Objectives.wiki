@@ -27,6 +27,10 @@ You might be interested in checking out:
 	<pointsOverride> 0 </pointsOverride>
 	<!-- Define a custom Faction, uses "Pirate" by default -->
 	<raidFaction>FactionDef</raidFaction>
+	<!-- Define custom arrival modes, for example: EdgeWalkIn, EdgeDrop, CenterDrop -->
+	<raidArriveMode>EdgeWalkIn</raidArriveMode>
+	<!-- Define custom raid strategies, uses ImmediateAttack by default-->
+	<raidStrategy>ImmediateAttack </raidStrategy>
 	<!-- Use true to get one random thing out of the lists, false to spawn/activate all -->
 	<random>false/true</random>
 	<!-- Define all missions you want to unlock with this -->
