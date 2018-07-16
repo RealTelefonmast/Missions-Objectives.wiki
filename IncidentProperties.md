@@ -1,4 +1,4 @@
-Incident Properties allow to define a completely custom incident for objectives that finished, or failed.
+Incident Properties allow to define a completely custom incident for objectives that finished, or failed and also for custom MissionIncidents (which can work like vanilla incidents as well).
 
 IncidentTypes:
 * CustomWorker - Use this if you want your own IncidentWorker to be run, or a vanilla one.
