@@ -16,6 +16,7 @@ When using Stuff or QualityCategory you will need to use parenthese to seperetat
 
 **Examples:**
 1.`Steel`
+
 2.`Component_Industrial,25,0.5`
 3.`Meleeweapon_LongSword`
 4.`(MeleeWeapon_Club, Gold, Masterwork),3,0.05`
