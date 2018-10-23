@@ -21,7 +21,7 @@ When using Stuff or QualityCategory you will need to use parenthese to seperetat
 4. `(MeleeWeapon_Club, Gold, Masterwork),3,0.05` 
 
 Now what does this mean? Depends on context!
-#As a requisite 
+# As a requisite 
 1. You need at least one steel.
 2. You need at least 25 Components.
 3. You need any LongSword, no matter the material or quality.
