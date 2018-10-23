@@ -1,6 +1,6 @@
 Objectives use various types, on this page we will go through each one in detail!
 
-### Custom
+***Custom***
 This type is mostly interesting for C# modders.
 It requires a custom Objective class to work.
 
