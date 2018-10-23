@@ -10,7 +10,7 @@ Full possible notation:
 **(Def, Stuff, QualityCategory),amount, chance**
 
 With:
-* Def      = The thing you are referring to, can be a ThingDef or a PawnKindDef
+* Def      = The defName of the ThingDef or PawnKindDef you are referring to.
 * Stuff    = A ThingDef, like Steel, Gold, Jade etc.
 * QualityCategory = Says what it is, anything from `Poor` to `Legendary`
 * amount   = A int value, 1 by default, usually defines amount, but can also define distance in a special case.
