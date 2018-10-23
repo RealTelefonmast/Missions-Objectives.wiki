@@ -2,9 +2,13 @@ Working with this framework requires you to understand a custom value called Thi
 ThingValues are a very versatile way of describing a Thing in RimWorld.
 
 General notation:
+
 **ThingDef,amount,chance**
+
 Full possible notation:
+
 **(Def, Stuff, QualityCategory),amount, chance**
+
 With:
 * Def      = The thing you are referring to, can be a ThingDef or a PawnKindDef
 * Stuff    = A ThingDef, like Steel, Gold, Jade etc.
