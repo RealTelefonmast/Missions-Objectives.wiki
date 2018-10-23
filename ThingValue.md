@@ -13,7 +13,7 @@ With:
 * Def      = The thing you are referring to, can be a ThingDef or a PawnKindDef
 * Stuff    = A ThingDef, like Steel, Gold, Jade etc.
 * QualityCategory = Says what it is, anything from `Poor` to `Legendary`
-* amount   = A int value, 1 by default, usually defines amount, but can also define destiance in a special case.
+* amount   = A int value, 1 by default, usually defines amount, but can also define distance in a special case.
 * chance   = A float value, to define chance, usually used for rewards.
 
 When using Stuff or QualityCategory you will need to use parenthese to seperetate, ThingDef, Stuff and Quality from amount and chance.
