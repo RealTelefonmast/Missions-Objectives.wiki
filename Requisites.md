@@ -6,7 +6,7 @@ Requisites are made up of 5 lists:
 * things - List of [ThingValue](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue)s that need to be owned.
 * jobs - List of JobDefs of which one needs to be started before the rest is checked for.
 
-*Additionally we have 5 bools to ensure versatility:
+*Additionally we have 5 bools to ensure versatility (all bools are false by default):
 * anyList - When true, any of the 5 lists needs to be finished, for the requisites to be complete.
 * anyObjective - When true, any objective in the `objectives` list will need to be complete for the whole list to be complete.
 * anyMission - When true, any mission will suffice
@@ -14,3 +14,20 @@ Requisites are made up of 5 lists:
 * anyThing - When true, any ThingValue will suffice
 
 JobDefs are counted as `any` by default, so any of the listed jobs needs to be started, then when all other requisites are complete the requisite will also count as complete.
+
+Example:
+```xml
+<requisites>
+	<objectives>
+		<li>Objective1</li>
+		<li>Objective2</li>
+	</objectives>
+	<missions>
+		<li>Mission1</li>
+		<li>Mission2</li>
+	</missions>
+	<anyList>true</anyList>
+	<anyObjective>true</anyObjective>
+<!--This means that the requisites are fulfilled when either, one of the objectives is done or all missions are completed.-->
+</requisites>
+```
