@@ -42,6 +42,10 @@ If you use the objective type Kill you will most likely need it as such:
 * `Mech_Centipede,5` - Kill 5 Centipedes
 * `Hare` - Kill 1 Hare
 
+If you are making a custom raid you can also make use of the `chance`:
+* `Town_Guard,4,0.5f` - Will spawn 5 Town Guards at a chance of 50%.
+* `Mech_Lancer` - Will spawn 1 Lancer at a chance of 100%.
+
 If you have any more questions join the Discord and ask me personally!
 
 https://discord.gg/byncXhu
