@@ -39,8 +39,8 @@ Now what does this mean? Depends on context!
 4. You will get 3 golden clubs with a quality of masterwork at a chance of 5%.
 
 If you use the objective type Kill you will most likely need it as such:
-`Mech_Centipede,5` - Kill 5 Centipedes
-`Hare` - Kill 1 Hare
+ `Mech_Centipede,5` - Kill 5 Centipedes
+ `Hare` - Kill 1 Hare
 
 If you have any more questions join the Discord and ask me personally!
 
