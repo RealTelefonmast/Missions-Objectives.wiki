@@ -15,10 +15,10 @@ With:
 When using Stuff or QualityCategory you will need to use parenthese to seperetate, ThingDef, Stuff and Quality from amount and chance.
 
 **Examples:** 
-1.`Steel` 
-2.`Component_Industrial,25,0.5` 
-3.`Meleeweapon_LongSword` 
-4.`(MeleeWeapon_Club, Gold, Masterwork),3,0.05` 
+1. `Steel` 
+2. `Component_Industrial,25,0.5` 
+3. `Meleeweapon_LongSword` 
+4. `(MeleeWeapon_Club, Gold, Masterwork),3,0.05` 
 
 Now what does this mean? Depends on context!
 #As a requisite 
