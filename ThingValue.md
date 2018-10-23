@@ -3,7 +3,7 @@ ThingValues are a very versatile way of describing a Thing in RimWorld.
 
 General notation:
 
-**ThingDef,amount,chance**
+**Def,amount,chance**
 
 Full possible notation:
 
