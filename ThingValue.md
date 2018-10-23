@@ -14,7 +14,7 @@ With:
 * Stuff    = A ThingDef, like Steel, Gold, Jade etc.
 * QualityCategory = Says what it is, anything from `Poor` to `Legendary`
 * amount   = A int value, 1 by default, usually defines amount, but can also define distance in a special case.
-* chance   = A float value from 0 to 1, 1 by default, to define chance, usually used for rewards.
+* chance   = A float value from 0 to 1, 1 by default, only used in rewards and custom raids.
 
 When using Stuff or QualityCategory you will need to use parenthese to seperetate, ThingDef, Stuff and Quality from amount and chance.
 
