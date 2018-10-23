@@ -15,7 +15,7 @@ Requisites are made up of 5 lists:
 
 JobDefs are counted as `any` by default, so any of the listed jobs needs to be started, then when all other requisites are complete the requisite will also count as complete.
 
-Example:
+**Example:**
 ```xml
 <requisites>
 	<objectives>
