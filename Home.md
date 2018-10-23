@@ -1,12 +1,12 @@
 ## Missions&Objectives - A framework for creating custom storylines.
 
-This modding tool allows you to create custom missions and objectives purely in xml.
-No C# needed!
+This modding tool allows you to create custom missions with objectives purely in xml.
+No C# needed, however you can still make your own Objective classes if you need to!
 
-This tool allows you to:
-* Create custom Missions with various objectives.
-* Create in-depth objectives with various types and custom work-stations and incidents.
-* Create mission or objective specific incidents that unlock when certain ones are complete.
+Main features:
+* Missions with various Objectives
+* A scenpart to manage missions on scenario-start
+* A custom Incidentworker which allows easy xml-created custom incidents
 * And much more which will be explained thoroughly.
 
 Continue: [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/1.-Get-Started)
