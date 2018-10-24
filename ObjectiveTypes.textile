@@ -1,0 +1,22 @@
+Objectives use various types, on this page we will go through each one in detail!
+
+**Custom**
+This type is mostly interesting for C# modders.
+It requires a custom Objective class to work.
+
+*Wait*
+This type will complete once the timer runs out.
+It requires the *timer* to be set up.
+Useful for timed events, i.e. "In 5 days a meteor will strike". 
+
+*Destroy*
+This type is for destroying certain things, like structures, items, plants etc.
+It requires the *targets* list inside *targetSettings* to be set up.
+
+*Kill*
+*Recruit*
+*ConstructOrCraft*
+*Own*
+*PawnCheck*
+*Research*
+*Travel*
