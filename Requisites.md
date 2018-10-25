@@ -3,7 +3,7 @@ Requisites are made up of 5 lists:
 * `objectives` - List of ObjectiveDefs that need to be finished*.
 * `missions` - List of MissionDefs that need to be finished*.
 * `researchProjects` - List of ResearchProjectDefs that need to be finished*.
-* `things` - List of [ThingValue](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue)s that need to be owned.
+* `things` - List of [ThingValue](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue)s that need to be owned*.
 * `jobs` - List of JobDefs of which one needs to be started before the rest is checked for.
 
 *Additionally we have 5 bools to ensure versatility (all bools are false by default):
