@@ -11,9 +11,17 @@ This page will elaborate the `spawnSettings` Component for IncidentProperties.
 ```
 * `spawnList` - List of [ThingValues](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue), defining the things and pawns that should spawn.
 ```xml
+    <!--For Things-->
     <spawnList>
         <li>(MeleeWeapon_Club, Gold, Masterwork),3,0.05</li>
         <li>Component_Industrial,25,0.5</li>
+    </spawnList>
+```
+```xml
+    <!--For Pawns-->
+    <spawnList>
+        <li>WildMan,10</li>
+        <li>Mech_Centipede,5,0.5</li>
     </spawnList>
 ```
 * `skyfallers` - Only used by IncidentType `Skyfaller`, defines skyfallers to spawn at locations specified by [positionFilter](https://github.com/RealTelefonmast/Missions-Objectives/wiki/PositionFilter).
