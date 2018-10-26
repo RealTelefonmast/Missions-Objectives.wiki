@@ -8,9 +8,9 @@ IncidentProperties, just like ObjectiveDefs, require a type to define what they 
 * `workerClass` - Only required when using type `CustomWorker`.
 * `category` - IncidentCategoryDef, defines what kind of category the incident is, default: "ThreatSmall".
 * `letterDef` - LetterDef, defines the kind of letter which appears, default: "NeutralEvent".
-#### Both letterLabel and letterDesc are already defined by the IncidentType, however you can overwrite them
-* `letterLabel` - Overwthe label of the letter which appears.
-* `letterDesc` - Define the description of the which that appears.
+###### Both letterLabel and letterDesc are already defined by the IncidentType, however you can overwrite them.
+* `letterLabel` - Overwrite the label of the letter which appears.
+* `letterDesc` - Overwrite the description of the letter which that appears.
 * `raidStrategy` - Only required when using type `
 
 **IncidentTypes:**
