@@ -13,4 +13,4 @@ If you have any extra questions, or can't get something to work, ask me in [my d
 
 **Next Up:** [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/1.-Get-Started)
 
-![The Mission Window](https://i.imgur.com/jZA1uDb.png)
+![The Mission Window](https://i.imgur.com/OdY9Bvl.png)
