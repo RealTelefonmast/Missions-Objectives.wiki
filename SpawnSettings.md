@@ -1,0 +1,27 @@
+This page will elaborate the `spawnSettings` Component for IncidentProperties.
+
+**Components:**
+* `mode` - The SpawnMode deciding how the things and pawns spawn, some modes are overwritten by the IncidentType though.
+    * Stockpile - Spawns inside a stockpile.
+    * Target - Spawns at the last known target of the objective.
+    * DropPod - Spawns via drop pod at a possible location defined by [positionFilter](https://github.com/RealTelefonmast/Missions-Objectives/wiki/PositionFilter).
+    * Scatter - Scatters around the map at possible locations defined by [positionFilter](https://github.com/RealTelefonmast/Missions-Objectives/wiki/PositionFilter).
+```xml
+    <mode>Stockpile</mode>
+```
+* `spawnList` - List of [ThingValues](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue), defining the things and pawns that should spawn.
+```xml
+    <spawnList>
+        <li>(MeleeWeapon_Club, Gold, Masterwork),3,0.05</li>
+        <li>Component_Industrial,25,0.5</li>
+    </spawnList>
+```
+* `skyfallers` - Only used by IncidentType `Skyfaller`, defines skyfallers to spawn at locations specified by [positionFilter](https://github.com/RealTelefonmast/Missions-Objectives/wiki/PositionFilter).
+```xml
+    <skyfallers>
+        <!--Will spawn a skyfaller with 100% chance-->
+        <ThingDef>SkyfallerDef</ThingDef>
+        <!--Will spawn a skyfaller with 25% chance-->
+        <ThingDef>SkyfallerDef,0.25</ThingDef>
+    </skyfallers>
+```
