@@ -13,8 +13,14 @@ Only one of either `targets`, `thingSettings` or `pawnSettings` must be used.
 #### Examples:
 For `targets`.
 ```xml
-    <>
-    </>
+    <targetSettings>
+        <any>true</any>
+        <targets>
+            <li>WoodFiredGenerator,2</li>
+            <li>ChemfuelPoweredGenerator,2</li>
+            <li>WindTurbine</li>
+        </targets>
+    </targetSettings>
 ```
 For `thingSettings`.
 ```xml
