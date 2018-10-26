@@ -14,9 +14,24 @@ This type is for destroying certain things, like structures, items, plants etc.
 It requires the *targets* list inside *targetSettings* to be set up.
 
 *Kill*
+Same as Destroy, except that *targets* needs to be filled with PawnKindDefs as you learn in the ThingValue page.
+
 *Recruit*
+This type is for recruiting pawns defined in *targetSettings*
+
 *ConstructOrCraft*
+This type is for constructing or crafting things defined in *targetSettings* it also makes use of the *thingSettings* part.
+
 *Own*
+This type if for owning things defined in *targetSettings*.
+
 *PawnCheck*
+This type makes use of the *pawnSettings* part in *targetSettings*, it checks the map for pawns matching that description.
+
 *Research*
+This type turns all things in *targetSettings* into a station, for pawns to work at.
+You can use skillRequirements to limit special pawns to do that objective
+You will need a `workAmount` higher than 0 for this to make any sense or work at all.
+
 *Travel*
+This objective uses the *travelSettings*, and requires caravans to either reach specific points, explore specified maps or raid/trade with other factions.
