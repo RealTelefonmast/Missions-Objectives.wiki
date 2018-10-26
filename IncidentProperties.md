@@ -1,6 +1,19 @@
-Incident Properties allow to define a completely custom incident for objectives that finished, or failed and also for custom MissionIncidents (which can work like vanilla incidents as well).
+`IncidentProperties` defines a custom "incident" which is used in objectives and the story incident.
+It offers many options for everyone who merely works with xml, but also can fire a custom IncidentWorker for advanced modders.
 
-IncidentTypes:
+IncidentProperties, just like ObjectiveDefs, require a type to define what they are used for.
+
+**Components:**
+* `type` - The [IncidentType] which defines what your incident should do.
+* `workerClass` - Only required when using type `CustomWorker`.
+* `category` - IncidentCategoryDef, defines what kind of category the incident is, default: "ThreatSmall".
+* `letterDef` - LetterDef, defines the kind of letter which appears, default: "NeutralEvent".
+#### Both letterLabel and letterDesc are already defined by the IncidentType, however you can overwrite them
+* `letterLabel` - Overwthe label of the letter which appears.
+* `letterDesc` - Define the description of the which that appears.
+* `raidStrategy` - Only required when using type `
+
+**IncidentTypes:**
 * CustomWorker - Use this if you want your own IncidentWorker to be run, or a vanilla one.
 * UnlockMission - Use this to activate missions in the `missionUnlocks` list.
 * RewardDropPod - This will spawn all items defined in the `spawnList` per drop pod, the position is defined by the filter.
