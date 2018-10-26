@@ -48,7 +48,7 @@ Requisites are used in MissionDefs, ObjectiveDefs and also StoryIncidentDefs. So
 
 JobDefs are counted as `any` by default, so any of the listed jobs needs to be started, then when all other requisites are complete the requisite will also count as complete.
 ***
-###### Example: 
+#### Example: 
 This describes that the requisites are only fulfilled when either, one of the objectives is done or all missions are completed.
 ```xml
 <requisites>
