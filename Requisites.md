@@ -1,4 +1,5 @@
 Requisites are used in MissionDefs, ObjectiveDefs and also StoryIncidentDefs. So you should probably know how they work!
+
 **Components:**
 * `objectives` - List of ObjectiveDefs that need to be finished*.
 ```xml
