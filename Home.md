@@ -9,6 +9,8 @@ Main features:
 * A custom Incidentworker which allows easy xml-created custom incidents
 * And much more which will be explained thoroughly.
 
+If you have any extra questions, or can't get something to work, ask me in [my discord](https://discord.gg/q3VsnzJ).
+
 Continue: [Get Started](https://github.com/RealTelefonmast/Missions-Objectives/wiki/1.-Get-Started)
 
 ![The Mission Window](https://i.imgur.com/jZA1uDb.png)
