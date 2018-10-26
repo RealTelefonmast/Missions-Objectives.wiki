@@ -1,4 +1,4 @@
-## Missions&Objectives - A framework for creating custom storylines.
+## Story Framework - A framework for creating custom storylines
 
 This modding tool allows you to create custom missions with objectives purely in xml.
 No C# needed, however you can still make your own Objective classes if you need to!
