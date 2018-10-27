@@ -27,9 +27,11 @@ This page will elaborate the `spawnSettings` Component for IncidentProperties.
 * `skyfallers` - Only used by IncidentType `Skyfaller`, defines skyfallers to spawn at locations specified by [positionFilter](https://github.com/RealTelefonmast/Missions-Objectives/wiki/PositionFilter).
 ```xml
     <skyfallers>
-        <!--Will spawn a skyfaller with 100% chance-->
+        <!--Will spawn 1 skyfaller with 100% chance-->
         <ThingDef>SkyfallerDef</ThingDef>
-        <!--Will spawn a skyfaller with 25% chance-->
-        <ThingDef>SkyfallerDef,0.25</ThingDef>
+        <!--Will spawn 2 skyfallers with 100% chance-->
+        <ThingDef>SkyfallerDef,5</ThingDef>
+        <!--Will spawn 5 skyfallers with 25% chance-->
+        <ThingDef>SkyfallerDef,2,0.25</ThingDef>
     </skyfallers>
 ```
