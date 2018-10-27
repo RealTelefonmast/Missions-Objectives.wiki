@@ -18,9 +18,21 @@ This page explains the newly added `raidSettings` component for `IncidentPropert
 ```
 * `canKidnap` - When true, allows the raid to kidnap pawns.
 ```xml
-    <canKidnap>false</canKidnap>
+    <canKidnap>true</canKidnap>
 ```
 * `canLeave` - When true, allows the raid to leave when satisfied, won't stop them from fleeing.
+```xml
+    <canLeave>true</canLeave>
+```
 * `sappers` - When true, allows the raid to use sappers.
+```xml
+    <sappers>false</sappers>
+```
 * `smart` - When true, allows the raid to use smart tactics.
+```xml
+    <smart>false</smart>
+```
 * `canSteal` - When true, allows the raid to steal things.
+```xml
+    <canSteal>false</canSteal>
+```
