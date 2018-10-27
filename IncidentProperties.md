@@ -35,18 +35,7 @@ IncidentProperties, just like ObjectiveDefs, require a type to define what they 
 ```xml
     <letterDesc>Custom description describing things.</letterDesc>
 ```
-* `faction` - Only required when using type `Raid`, specify the FactionDef of your raid, friendly factions make it a friendly "raid", default: "Pirate".
-```xml
-    <faction>Pirate</faction>
-```
-* `raidStrategy` - Only required when using type `Raid`, specify the RaidStrategyDef, default: "ImmediateAttack".
-```xml
-    <raidStrategy>ImmediateAttack</raidStrategy>
-```
-* `arriveMode` - Only required when using type `Raid`, specify the PawnsArrivalModeDef, default: "EdgeWalkIn".
-```xml
-    <arriveMode>EdgeWalkIn</arriveMode>
-```
+* `raidSettings` - Specify your custom raid in more detail. [More Info](https://github.com/RealTelefonmast/Missions-Objectives/wiki/RaidSettings)
 * `tale` - Only required when using type `Custom`, specify the TaleDef of your incident.
 ```xml
     <tale>ShipPartCrash</tale>
