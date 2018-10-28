@@ -15,7 +15,7 @@ Objectives pose the main active part, there are many different [types](https://g
 ### Story ScenPart
 Create custom storylines with Scenarios, have different paths for the player to choose as they start a new game!
 
-** And much more which will be explained thoroughly. **
+**And much more which will be explained thoroughly.**
 
 If you have any extra questions, or can't get something to work, ask me in [my discord](https://discord.gg/q3VsnzJ).
 
