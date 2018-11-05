@@ -1,4 +1,4 @@
-## Story Framework - Add Missions with Objectives to your mod
+## Story Framework - Add Missions with Objectives to your Mod
 
 This modding tool allows you to create custom missions with objectives purely in xml.
 No C# needed, however you can still make your own Objective classes if you need to!
