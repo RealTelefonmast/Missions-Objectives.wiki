@@ -18,3 +18,23 @@
               <minColonistsToLose>5</minColonistsToLose>  
           </targetSettings>
       ```
+
+#### Example:
+Here you can see an example that makes the Objective or Mission fail when another Objective or Mission is failed, ***or*** when specified targets get destroyed ***or*** when at least 4 colonists die.
+```xml
+	<failConditions>
+		<missions>
+			<li>MissionNumberOne</li>
+		</missions>
+		<objectives>
+			<li>ObjectiveThatYouShouldntFail</li>
+		</objectives>
+		<whenFinished>false</whenFinished>
+		<targets>
+			<li>Turret_MiniTurret,3</li>
+			<li>Turret_Sniper,1</li>
+		</targets>
+		<any>false</any>
+		<minColonistsToLose>4</minColonistsToLose>
+	</failConditions>
+```
