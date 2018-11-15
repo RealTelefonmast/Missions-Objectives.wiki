@@ -25,8 +25,8 @@ This type is for constructing or crafting things defined in *targetSettings* it 
 *Own*
 This type if for owning things defined in *targetSettings*.
 
-*PawnCheck*
-This type makes use of the *pawnSettings* part in *targetSettings*, it checks the map for pawns matching that description.
+*MapCheck*
+An objective which checks the map for any objects and finished when all exist, it uses `thingSettings`, `pawnSettings` and `targets` inside `targetSettings` and allows to require all of them at once.
 
 *Research*
 This type turns all things in *targetSettings* into a station, for pawns to work at.
