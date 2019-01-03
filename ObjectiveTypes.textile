@@ -23,7 +23,7 @@ This type is for recruiting pawns defined in *targetSettings*
 This type is for constructing or crafting things defined in *targetSettings* it also makes use of the *thingSettings* part.
 
 *Own*
-This type if for owning things defined in *targetSettings*.
+This type is for owning things defined in *targetSettings*.
 
 *MapCheck*
 An objective which checks the map for any objects and finished when all exist, it uses `thingSettings`, `pawnSettings` and `targets` inside `targetSettings` and allows to require all of them at once.
