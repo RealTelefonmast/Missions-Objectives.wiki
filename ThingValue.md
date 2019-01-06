@@ -18,7 +18,7 @@ With:
 
 When using Stuff or QualityCategory you will need to use parenthese to seperetate, ThingDef, Stuff and Quality from amount and chance.
 
-**Examples:** 
+***Examples:*** 
 1. `Steel` 
 2. `Component_Industrial,25,0.5` 
 3. `Meleeweapon_LongSword` 
