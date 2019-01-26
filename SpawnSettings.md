@@ -29,9 +29,9 @@ This page will elaborate the `spawnSettings` Component for IncidentProperties.
     <skyfallers>
         <!--Will spawn 1 skyfaller with 100% chance-->
         <SkyfallerDef>ThingDef</SkyfallerDef>
-        <!--Will spawn 2 skyfallers with 100% chance-->
+        <!--Will spawn 5 skyfallers with 100% chance-->
         <SkyfallerDef>ThingDef,5</SkyfallerDef>
-        <!--Will spawn 5 skyfallers with 25% chance-->
+        <!--Will spawn 2 skyfallers with 25% chance-->
         <SkyfallerDef>ThingDef,2,0.25</SkyfallerDef>
     </skyfallers>
 ```
