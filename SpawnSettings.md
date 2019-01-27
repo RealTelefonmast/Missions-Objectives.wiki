@@ -9,6 +9,7 @@ This page will elaborate the `spawnSettings` Component for IncidentProperties.
 ```xml
     <mode>Stockpile</mode>
 ```
+* `singleChance` - Selects the first single item by their chance from the `skyfallers` list, if all chances fail, the last item will be selected no matter what.
 * `spawnList` - List of [ThingValues](https://github.com/RealTelefonmast/Missions-Objectives/wiki/ThingValue), defining the things and pawns that should spawn.
 ```xml
     <!--For Things-->
