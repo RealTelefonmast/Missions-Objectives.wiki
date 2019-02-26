@@ -46,6 +46,12 @@ Requisites are used in MissionDefs, ObjectiveDefs and also StoryIncidentDefs. So
 * `anyResearch` - When true, any research project will suffice
 * `anyThing` - When true, any ThingValue will suffice
 
+### Multi Pathing:
+These bools are used to allow multiple paths in a story, by allowing Missions or Objectives to start when other Missions or Objectives failed.
+Check out [Multi-Pathing](https://github.com/RealTelefonmast/Missions-Objectives/wiki/Multi-Pathing) for more info!
+* `failedObjectives` - If true, the requisites will check whether the listed objectives are failed before being fulfilled, false by default.
+* `failedMissions` - If true, the requisites will check whether the listed missions are failed before being fulfilled, false by default.
+
 JobDefs are counted as `any` by default, so any of the listed jobs needs to be started, then when all other requisites are complete the requisite will also count as complete.
 ***
 #### Example: 
